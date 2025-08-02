@@ -1,0 +1,8 @@
+{
+  "appName": "App de Lectura Moderna",
+  "appDescription": "La mejor medición de luz y agua del mundo.",
+  "signInWithGoogle": "Iniciar sesión con Google",
+  "signInWithPasskey": "Iniciar sesión con passKey",
+  "error": "Error",
+  "loading": "Cargando..."
+}
