@@ -3,5 +3,7 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
-  }
+  },
+  "CodeGPT.apiKey": "CodeGPT Plus Beta",
+  "java.compile.nullAnalysis.mode": "automatic"
 }
